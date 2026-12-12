@@ -1,0 +1,150 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+background-color:#f5f3fa;
+font-family: arial , sans-serif;
+color: #39365d;
+min-height: 100vh;
+padding: 30px 15px;
+}
+.logo{
+text-align: center;
+font-size: 32px;
+margin-bottom: 25px;
+font-weight: bold;
+}
+.logo span{
+    color: #f28a83;
+}
+.card{
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #fffdf9;
+  border-radius: 25px;
+ padding: 20px;
+ overflow: hidden;
+}
+.banner{
+    background-color: #5146ce;
+    color: white;
+    height: 280px;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+}
+.banner h3{
+font-size: 14px;
+border: 1px solid #aaa2ff;
+padding: 12px;
+border-radius: 30px;
+width: fit-content
+}
+.banner p{
+ align-self: flex-end;
+max-width: 180px;
+font-size: 20px;
+}
+.profile{
+    text-align: center;
+    margin-top: -65px;
+    position: relative;
+}
+.avatar{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 12px auto;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0, 0,0.08);
+}
+.status{
+    color: #5baf78;
+    font-size: 14px;
+    margin-bottom: 20px;
+
+}
+.bio{
+    max-width: 490px;
+    margin: 10px auto;
+    line-height: 1.2;
+    color: #777;
+}
+.stats{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin: 45px 0;
+    
+}
+.stats h2{
+    font-size: 30px;
+    font-weight: normal;
+}
+.stats p{
+    color: #888;
+    margin-top: 8px;
+    font-size: 14px;
+}
+.interests{
+    text-align: center;
+    margin-bottom: 35px;
+}
+.interests h3{
+font-size: 18px;
+margin-bottom: 20px;
+}
+.tags span{
+    padding: 12px 18px;
+    border-radius: 15px;
+    font-size: 14px;
+    background-color: #e8e4ff;
+   color: #5146ce;
+}
+.tags span:nth-child(2){
+background-color: #e0f3ef;
+color: #57996a;
+}
+.tags span:nth-child(3){
+background-color:#f7e6d4;
+color:#b77e4c ;
+
+}
+.contact{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #5146ce;
+   color: white;
+   padding: 20px;
+   border-radius: 18px;
+   font-weight: bold;
+   transition: 0.3s;
+}
+.contact:hover{
+background-color: #3930a5;
+transform: translateY(-3px);
+
+}
+.foo{
+    text-align: center;
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 20px;
+}
+.lfooter{
+    font-size: 0.85rem;
+    color: #7b7b93;
+    margin-top: 12px;
+    text-align: center;
+}
+.lfooter span{
+color: #ff5252;
+
+}
